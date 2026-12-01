@@ -27159,158 +27159,721 @@
           ]
         }
       ],
+      "results": [
+        {
+          "symbol": "SOFI",
+          "name": "SoFi Technologies, Inc.",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 13.37,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ],
+          "priceAtClose": 13.48,
+          "actualWin": true,
+          "correct": false
+        },
+        {
+          "symbol": "XP",
+          "name": "XP Inc.",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 16.99,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ],
+          "priceAtClose": 17.37,
+          "actualWin": true,
+          "correct": false
+        },
+        {
+          "symbol": "SNDK",
+          "name": "Sandisk Corporation",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 85.36,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ],
+          "priceAtClose": 89.83,
+          "actualWin": true,
+          "correct": false
+        },
+        {
+          "symbol": "PBR",
+          "name": "Petroleo Brasileiro S.A. Petrob",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 16.84,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ],
+          "priceAtClose": 16.77,
+          "actualWin": false,
+          "correct": true
+        },
+        {
+          "symbol": "TSLA",
+          "name": "Tesla, Inc.",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 400,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ],
+          "priceAtClose": 413.73,
+          "actualWin": true,
+          "correct": false
+        },
+        {
+          "symbol": "ABEV",
+          "name": "Ambev S.A.",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 2.88,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ],
+          "priceAtClose": 2.84,
+          "actualWin": false,
+          "correct": true
+        },
+        {
+          "symbol": "MARA",
+          "name": "MARA Holdings, Inc.",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 5.59,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ],
+          "priceAtClose": 5.77,
+          "actualWin": true,
+          "correct": false
+        },
+        {
+          "symbol": "BBD",
+          "name": "Banco Bradesco Sa",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 2.8,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ],
+          "priceAtClose": 2.87,
+          "actualWin": true,
+          "correct": false
+        },
+        {
+          "symbol": "NOK",
+          "name": "Nokia Corporation Sponsored",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 7.58,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ],
+          "priceAtClose": 7.91,
+          "actualWin": true,
+          "correct": false
+        },
+        {
+          "symbol": "IREN",
+          "name": "IREN LIMITED",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 13.61,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ],
+          "priceAtClose": 14.89,
+          "actualWin": true,
+          "correct": false
+        }
+      ],
+      "accuracy": 20,
+      "postmortem": ""
+    },
+    {
+      "date": "2026-12-01",
+      "predictions": [
+        {
+          "symbol": "NU",
+          "name": "Nu Holdings Ltd.",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 12.97,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ]
+        },
+        {
+          "symbol": "AAL",
+          "name": "American Airlines Group, Inc.",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 12.85,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ]
+        },
+        {
+          "symbol": "SNDK",
+          "name": "Sandisk Corporation",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 89.83,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ]
+        },
+        {
+          "symbol": "STLA",
+          "name": "Stellantis N.V.",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 3.7,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ]
+        },
+        {
+          "symbol": "INTC",
+          "name": "Intel Corporation",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 59.2,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ]
+        },
+        {
+          "symbol": "SPCX",
+          "name": "Space Exploration Technologies ",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 137.92,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ]
+        },
+        {
+          "symbol": "AAPL",
+          "name": "Apple Inc.",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 354,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ]
+        },
+        {
+          "symbol": "GEN",
+          "name": "Gen Digital Inc.",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 30,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ]
+        },
+        {
+          "symbol": "GOOGL",
+          "name": "Alphabet Inc.",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 295.16,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ]
+        },
+        {
+          "symbol": "GRAB",
+          "name": "Grab Holdings Limited",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 2.86,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ]
+        }
+      ],
       "results": null,
       "accuracy": null
     }
   ],
   "optimizationState": {
     "sourceWeights": {
-      "Polymarket": 0.14264652056698454,
-      "Market Data": 0.18154487703069544,
-      "News Sentiment": 0.39029348700666044,
+      "Polymarket": 0.14264652056698457,
+      "Market Data": 0.18154487703069547,
+      "News Sentiment": 0.3902934870066604,
       "X / Twitter": 0.2855151153956596
     },
     "classDeltas": {
       "equity": {
         "delta": {
-          "Polymarket": 0.19138561861949105,
-          "Market Data": 0.1946223766181709,
-          "News Sentiment": 0.20222011565990994,
-          "X / Twitter": 0.20647945138382306
+          "Polymarket": 0.1108928046222256,
+          "Market Data": 0.11381397871603417,
+          "News Sentiment": 0.12067093820120366,
+          "X / Twitter": 0.12451498869203527
         },
-        "epoch": 88,
+        "epoch": 90,
         "effectiveWeights": {
-          "Polymarket": 0.14134860142143013,
-          "Market Data": 0.1804762411622401,
-          "News Sentiment": 0.3909552047760536,
-          "X / Twitter": 0.2872199526402762
+          "Polymarket": 0.14147481041284277,
+          "Market Data": 0.18058038964023276,
+          "News Sentiment": 0.3908911441317076,
+          "X / Twitter": 0.2870536558152168
         }
       },
       "crypto": {
         "delta": {
-          "Polymarket": 0.0032542180184134896,
-          "Market Data": -0.08078094472360757,
-          "News Sentiment": 0.12215590939659787,
-          "X / Twitter": 0.030818725313023376
+          "Polymarket": 0.0031253509848843154,
+          "Market Data": -0.07758201931255271,
+          "News Sentiment": 0.11731853538449259,
+          "X / Twitter": 0.02959830379062765
         },
         "epoch": 16,
         "effectiveWeights": {
-          "Polymarket": 0.13681479238777638,
-          "Market Data": 0.16008839983582868,
-          "News Sentiment": 0.4216008962890658,
-          "X / Twitter": 0.2814959114873292
+          "Polymarket": 0.13705517575543968,
+          "Market Data": 0.16090424085532998,
+          "News Sentiment": 0.4203577241052261,
+          "X / Twitter": 0.2816828592840042
         }
       },
       "commodity": {
         "delta": {
-          "Polymarket": -0.03680916482542335,
-          "Market Data": 0.06757852502861027,
-          "News Sentiment": 0.0665380265937105,
-          "X / Twitter": 0.1209204067326612
+          "Polymarket": -0.03535152189833659,
+          "Market Data": 0.0649024154374773,
+          "News Sentiment": 0.06390312074059956,
+          "X / Twitter": 0.11613195862604782
         },
         "epoch": 5,
         "effectiveWeights": {
-          "Polymarket": 0.12836589690480635,
-          "Market Data": 0.18134578787222702,
-          "News Sentiment": 0.38946003257091066,
-          "X / Twitter": 0.300828282652056
+          "Polymarket": 0.1289088433264121,
+          "Market Data": 0.1813615666625467,
+          "News Sentiment": 0.3895099681952771,
+          "X / Twitter": 0.3002196218157641
         }
       },
       "index": {
         "delta": {
-          "Polymarket": -0.03457289380379019,
-          "Market Data": 0.020882151422918886,
-          "News Sentiment": 0.12914724526179167,
-          "X / Twitter": 0.154857463208224
+          "Polymarket": -0.0332038072091601,
+          "Market Data": 0.0200552182265713,
+          "News Sentiment": 0.12403301434942471,
+          "X / Twitter": 0.14872510766517832
         },
         "epoch": 5,
         "effectiveWeights": {
-          "Polymarket": 0.12520249776071055,
-          "Market Data": 0.1684300697628764,
-          "News Sentiment": 0.40350216313914816,
-          "X / Twitter": 0.3028652693372649
+          "Polymarket": 0.12586207377797573,
+          "Market Data": 0.16894595549482772,
+          "News Sentiment": 0.40300653484919596,
+          "X / Twitter": 0.30218543587800056
         }
       }
     },
-    "epoch": 114,
-    "weightLR": 0.02809757434745082,
+    "epoch": 116,
+    "weightLR": 0.02785430072655778,
     "history": [
-      {
-        "date": "2026-11-06",
-        "weights": {
-          "Polymarket": 0.14264652056698454,
-          "Market Data": 0.18154487703069544,
-          "News Sentiment": 0.3902934870066604,
-          "X / Twitter": 0.2855151153956596
-        },
-        "classWeights": {
-          "equity": {
-            "Polymarket": 0.13696029636901508,
-            "Market Data": 0.1768231877290041,
-            "News Sentiment": 0.3931433512842639,
-            "X / Twitter": 0.29307316461771693
-          },
-          "crypto": {
-            "Polymarket": 0.13183574197238487,
-            "Market Data": 0.1442741093898519,
-            "News Sentiment": 0.4466168708373567,
-            "X / Twitter": 0.2772732778004065
-          },
-          "commodity": {
-            "Polymarket": 0.11783000207944158,
-            "Market Data": 0.18089482132993517,
-            "News Sentiment": 0.38816967289593707,
-            "X / Twitter": 0.31310550369468615
-          },
-          "index": {
-            "Polymarket": 0.11247648783802938,
-            "Market Data": 0.15814402830029617,
-            "News Sentiment": 0.41298363388466885,
-            "X / Twitter": 0.31639584997700565
-          }
-        },
-        "accuracy": 30,
-        "epoch": 85,
-        "assetClass": "equity"
-      },
-      {
-        "date": "2026-11-06",
-        "weights": {
-          "Polymarket": 0.14264652056698454,
-          "Market Data": 0.18154487703069544,
-          "News Sentiment": 0.3902934870066604,
-          "X / Twitter": 0.2855151153956596
-        },
-        "classWeights": {
-          "equity": {
-            "Polymarket": 0.13724101470953906,
-            "Market Data": 0.17705873754542473,
-            "News Sentiment": 0.3930057118619793,
-            "X / Twitter": 0.292694535883057
-          },
-          "crypto": {
-            "Polymarket": 0.13206582727333038,
-            "Market Data": 0.14496295794068928,
-            "News Sentiment": 0.4454889909782729,
-            "X / Twitter": 0.2774822238077074
-          },
-          "commodity": {
-            "Polymarket": 0.1182896133613407,
-            "Market Data": 0.1809205553937402,
-            "News Sentiment": 0.38823940849718885,
-            "X / Twitter": 0.3125504227477302
-          },
-          "index": {
-            "Polymarket": 0.113028446013091,
-            "Market Data": 0.15860374667015165,
-            "News Sentiment": 0.41257606732588575,
-            "X / Twitter": 0.31579173999087173
-          }
-        },
-        "accuracy": 30,
-        "epoch": 86,
-        "assetClass": "equity"
-      },
       {
         "date": "2026-11-10",
         "weights": {
@@ -28374,9 +28937,85 @@
         "accuracy": 0,
         "epoch": 114,
         "assetClass": "equity"
+      },
+      {
+        "date": "2026-11-28",
+        "weights": {
+          "Polymarket": 0.14264652056698457,
+          "Market Data": 0.18154487703069547,
+          "News Sentiment": 0.39029348700666044,
+          "X / Twitter": 0.2855151153956596
+        },
+        "classWeights": {
+          "equity": {
+            "Polymarket": 0.14141331484823794,
+            "Market Data": 0.18052964943641137,
+            "News Sentiment": 0.39092236550278764,
+            "X / Twitter": 0.2871346702125631
+          },
+          "crypto": {
+            "Polymarket": 0.13693628854532391,
+            "Market Data": 0.16050009020658854,
+            "News Sentiment": 0.42097301280789967,
+            "X / Twitter": 0.2815906084401879
+          },
+          "commodity": {
+            "Polymarket": 0.1286398826323479,
+            "Market Data": 0.18135383685011935,
+            "News Sentiment": 0.38948542373168993,
+            "X / Twitter": 0.3005208567858429
+          },
+          "index": {
+            "Polymarket": 0.12553529646439068,
+            "Market Data": 0.1686905723077263,
+            "News Sentiment": 0.4032521315745848,
+            "X / Twitter": 0.3025219996532983
+          }
+        },
+        "accuracy": 20,
+        "epoch": 115,
+        "assetClass": "equity"
+      },
+      {
+        "date": "2026-11-28",
+        "weights": {
+          "Polymarket": 0.14264652056698457,
+          "Market Data": 0.18154487703069547,
+          "News Sentiment": 0.3902934870066604,
+          "X / Twitter": 0.2855151153956596
+        },
+        "classWeights": {
+          "equity": {
+            "Polymarket": 0.14147481041284277,
+            "Market Data": 0.18058038964023276,
+            "News Sentiment": 0.3908911441317076,
+            "X / Twitter": 0.2870536558152168
+          },
+          "crypto": {
+            "Polymarket": 0.13705517575543968,
+            "Market Data": 0.16090424085532998,
+            "News Sentiment": 0.4203577241052261,
+            "X / Twitter": 0.2816828592840042
+          },
+          "commodity": {
+            "Polymarket": 0.1289088433264121,
+            "Market Data": 0.1813615666625467,
+            "News Sentiment": 0.3895099681952771,
+            "X / Twitter": 0.3002196218157641
+          },
+          "index": {
+            "Polymarket": 0.12586207377797573,
+            "Market Data": 0.16894595549482772,
+            "News Sentiment": 0.40300653484919596,
+            "X / Twitter": 0.30218543587800056
+          }
+        },
+        "accuracy": 20,
+        "epoch": 116,
+        "assetClass": "equity"
       }
     ],
-    "lastOptimizedDate": "2026-11-27"
+    "lastOptimizedDate": "2026-11-28"
   },
   "learnings": "Here are 3 concise rules to guide tomorrow's predictions, based on recent postmortems:\n\n*   **Confidence Thresholds for Predictions:**\n    *   **WIN Signals:** Only trust \"WIN\" predictions with a confidence level of 65% or higher. Any \"WIN\" prediction below 60% confidence must be reclassified as a \"LOSE\" prediction. \"WIN\" predictions between 60-64% confidence should be treated as \"HOLD\". (Synthesizes learnings from 10-23, 10-29, 10-30, and 11-03 regarding unreliable low-to-moderate conviction WINs and the pervasive WIN bias).\n    *   **LOSE Signals:** Only trust \"LOSE\" predictions with a confidence level of 50% or higher. \"LOSE\" predictions below 50% confidence should be treated as \"HOLD\". (Based on 11-03's adjustment to filter out ambiguous low-conviction LOSE signals, overriding earlier observations of low-conviction LOSE accuracy).\n\n*   **Brazilian-Linked Equities Override:** For any Brazilian-linked ticker (e.g., NU, PBR, VALE), any \"WIN\" prediction from the model must be automatically downgraded to a \"HOLD\" or \"SELL\" recommendation, regardless of its confidence level. This addresses a systemic blind spot identified on 10-27.\n\n*   **Volatility-Adjusted Filter for WINs:** Before acting on any \"WIN\" prediction, assess the stock's implied volatility or specific downside risk metrics. If these indicate high risk (as seen with GOOGL and CIFR on 10-28), downgrade the prediction to \"HOLD\" or \"AVOID\" to"
 }
