@@ -31632,158 +31632,721 @@
           ]
         }
       ],
+      "results": [
+        {
+          "symbol": "IREN",
+          "name": "IREN LIMITED",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 14.29,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ],
+          "priceAtClose": 13.74,
+          "actualWin": false,
+          "correct": true
+        },
+        {
+          "symbol": "BAC",
+          "name": "Bank of America Corporation",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 46.44,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ],
+          "priceAtClose": 45.32,
+          "actualWin": false,
+          "correct": true
+        },
+        {
+          "symbol": "CRWV",
+          "name": "CoreWeave, Inc.",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 46.94,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ],
+          "priceAtClose": 43.93,
+          "actualWin": false,
+          "correct": true
+        },
+        {
+          "symbol": "STLA",
+          "name": "Stellantis N.V.",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 3.27,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ],
+          "priceAtClose": 3.22,
+          "actualWin": false,
+          "correct": true
+        },
+        {
+          "symbol": "GRAB",
+          "name": "Grab Holdings Limited",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 2.79,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ],
+          "priceAtClose": 2.71,
+          "actualWin": false,
+          "correct": true
+        },
+        {
+          "symbol": "NU",
+          "name": "Nu Holdings Ltd.",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 13.03,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ],
+          "priceAtClose": 12.23,
+          "actualWin": false,
+          "correct": true
+        },
+        {
+          "symbol": "WULF",
+          "name": "TeraWulf Inc.",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 11.19,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ],
+          "priceAtClose": 10.2,
+          "actualWin": false,
+          "correct": true
+        },
+        {
+          "symbol": "T",
+          "name": "AT&T Inc.",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 22.33,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ],
+          "priceAtClose": 22.47,
+          "actualWin": true,
+          "correct": false
+        },
+        {
+          "symbol": "INTC",
+          "name": "Intel Corporation",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 57.55,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ],
+          "priceAtClose": 53.28,
+          "actualWin": false,
+          "correct": true
+        },
+        {
+          "symbol": "RIVN",
+          "name": "Rivian Automotive, Inc.",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 10.81,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ],
+          "priceAtClose": 11.01,
+          "actualWin": true,
+          "correct": false
+        }
+      ],
+      "accuracy": 80,
+      "postmortem": ""
+    },
+    {
+      "date": "2026-12-11",
+      "predictions": [
+        {
+          "symbol": "SOFI",
+          "name": "SoFi Technologies, Inc.",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 12.65,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ]
+        },
+        {
+          "symbol": "HL",
+          "name": "Hecla Mining Company",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 12.33,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ]
+        },
+        {
+          "symbol": "AES",
+          "name": "The AES Corporation",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 15.04,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ]
+        },
+        {
+          "symbol": "STLA",
+          "name": "Stellantis N.V.",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 3.22,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ]
+        },
+        {
+          "symbol": "AVGO",
+          "name": "Broadcom Inc.",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 322.66,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ]
+        },
+        {
+          "symbol": "F",
+          "name": "Ford Motor Company",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 11.41,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ]
+        },
+        {
+          "symbol": "LYG",
+          "name": "Lloyds Banking Group Plc",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 4.72,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ]
+        },
+        {
+          "symbol": "MU",
+          "name": "Micron Technology, Inc.",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 709.77,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ]
+        },
+        {
+          "symbol": "RIG",
+          "name": "Transocean Ltd (Switzerland)",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 4.8,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ]
+        },
+        {
+          "symbol": "NU",
+          "name": "Nu Holdings Ltd.",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 12.23,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ]
+        }
+      ],
       "results": null,
       "accuracy": null
     }
   ],
   "optimizationState": {
     "sourceWeights": {
-      "Polymarket": 0.14264652056698454,
-      "Market Data": 0.18154487703069547,
-      "News Sentiment": 0.39029348700666044,
+      "Polymarket": 0.1426465205669845,
+      "Market Data": 0.18154487703069544,
+      "News Sentiment": 0.3902934870066605,
       "X / Twitter": 0.2855151153956596
     },
     "classDeltas": {
       "equity": {
         "delta": {
-          "Polymarket": 0.14769505964113538,
-          "Market Data": 0.14927354553054367,
-          "News Sentiment": 0.15297877275904895,
-          "X / Twitter": 0.1550559442192543
+          "Polymarket": 0.19079409602453465,
+          "Market Data": 0.1922186795397256,
+          "News Sentiment": 0.19556264711345162,
+          "X / Twitter": 0.19743729435628696
         },
-        "epoch": 102,
+        "epoch": 104,
         "effectiveWeights": {
-          "Polymarket": 0.14201259811702396,
-          "Market Data": 0.18102360773494738,
-          "News Sentiment": 0.39061748693336706,
-          "X / Twitter": 0.28634630721466153
+          "Polymarket": 0.14207432520184102,
+          "Market Data": 0.18107442138676064,
+          "News Sentiment": 0.3905860055075211,
+          "X / Twitter": 0.2862652479038772
         }
       },
       "crypto": {
         "delta": {
-          "Polymarket": 0.0024525151853797495,
-          "Market Data": -0.06087990801567633,
-          "News Sentiment": 0.09206181672028421,
-          "X / Twitter": 0.023226283978688637
+          "Polymarket": 0.002355395584038711,
+          "Market Data": -0.05846906365825555,
+          "News Sentiment": 0.08841616877816096,
+          "X / Twitter": 0.022306523133132566
         },
         "epoch": 16,
         "effectiveWeights": {
-          "Polymarket": 0.1382982975705484,
-          "Market Data": 0.1652093899322135,
-          "News Sentiment": 0.41386984129325954,
-          "X / Twitter": 0.2826224712039786
+          "Polymarket": 0.13847604102681355,
+          "Market Data": 0.1658371123963958,
+          "News Sentiment": 0.4129338438792473,
+          "X / Twitter": 0.2827530026975433
         }
       },
       "commodity": {
         "delta": {
-          "Polymarket": -0.02774093044310172,
-          "Market Data": 0.05093001080457207,
-          "News Sentiment": 0.05014584754399262,
-          "X / Twitter": 0.09113069009393758
+          "Polymarket": -0.02664238959755489,
+          "Market Data": 0.048913182376711016,
+          "News Sentiment": 0.04816007198125051,
+          "X / Twitter": 0.08752191476621764
         },
         "epoch": 5,
         "effectiveWeights": {
-          "Polymarket": 0.13177358601503902,
-          "Market Data": 0.18143352391244508,
-          "News Sentiment": 0.3897483487779816,
-          "X / Twitter": 0.29704454129453417
+          "Polymarket": 0.1321912581527555,
+          "Market Data": 0.18144245749216897,
+          "News Sentiment": 0.3897796431287777,
+          "X / Twitter": 0.29658664122629785
         }
       },
       "index": {
         "delta": {
-          "Polymarket": -0.026055582808694043,
-          "Market Data": 0.015737665140541476,
-          "News Sentiment": 0.09733078065523199,
-          "X / Twitter": 0.11670707922412409
+          "Polymarket": -0.025023781729469757,
+          "Market Data": 0.015114453600976033,
+          "News Sentiment": 0.0934764817412848,
+          "X / Twitter": 0.11208547888684876
         },
         "epoch": 5,
         "effectiveWeights": {
-          "Polymarket": 0.12934752018122334,
-          "Market Data": 0.1716451352768917,
-          "News Sentiment": 0.40038172376770176,
-          "X / Twitter": 0.29862562077418325
+          "Polymarket": 0.12985640937234172,
+          "Market Data": 0.17203547844727493,
+          "News Sentiment": 0.3999977256098509,
+          "X / Twitter": 0.2981103865705325
         }
       }
     },
-    "epoch": 128,
-    "weightLR": 0.02651650429449553,
+    "epoch": 130,
+    "weightLR": 0.026311740579210877,
     "history": [
-      {
-        "date": "2026-11-18",
-        "weights": {
-          "Polymarket": 0.14264652056698454,
-          "Market Data": 0.1815448770306954,
-          "News Sentiment": 0.3902934870066604,
-          "X / Twitter": 0.2855151153956596
-        },
-        "classWeights": {
-          "equity": {
-            "Polymarket": 0.1398546193345663,
-            "Market Data": 0.17923953341326113,
-            "News Sentiment": 0.39170879049302576,
-            "X / Twitter": 0.2891970567591468
-          },
-          "crypto": {
-            "Polymarket": 0.1346349174364899,
-            "Market Data": 0.15292061806093374,
-            "News Sentiment": 0.4327176160080685,
-            "X / Twitter": 0.2797268484945079
-          },
-          "commodity": {
-            "Polymarket": 0.12359388849093063,
-            "Market Data": 0.18117656160196052,
-            "News Sentiment": 0.38895332083305223,
-            "X / Twitter": 0.3062762290740567
-          },
-          "index": {
-            "Polymarket": 0.11942044266756052,
-            "Market Data": 0.1638363442096598,
-            "News Sentiment": 0.4078305482147039,
-            "X / Twitter": 0.30891266490807573
-          }
-        },
-        "accuracy": 90,
-        "epoch": 99,
-        "assetClass": "equity"
-      },
-      {
-        "date": "2026-11-18",
-        "weights": {
-          "Polymarket": 0.14264652056698454,
-          "Market Data": 0.1815448770306954,
-          "News Sentiment": 0.3902934870066604,
-          "X / Twitter": 0.2855151153956596
-        },
-        "classWeights": {
-          "equity": {
-            "Polymarket": 0.13999336254087674,
-            "Market Data": 0.17935468503219731,
-            "News Sentiment": 0.39163917621652083,
-            "X / Twitter": 0.28901277621040516
-          },
-          "crypto": {
-            "Polymarket": 0.13480360395027538,
-            "Market Data": 0.15346103715152942,
-            "News Sentiment": 0.43186701571158104,
-            "X / Twitter": 0.27986834318661424
-          },
-          "commodity": {
-            "Polymarket": 0.1239538252182892,
-            "Market Data": 0.18119128572968354,
-            "News Sentiment": 0.38899589109100297,
-            "X / Twitter": 0.3058589979610243
-          },
-          "index": {
-            "Polymarket": 0.1198555779034534,
-            "Market Data": 0.16418657641857173,
-            "News Sentiment": 0.40750590622624483,
-            "X / Twitter": 0.30845193945173005
-          }
-        },
-        "accuracy": 90,
-        "epoch": 100,
-        "assetClass": "equity"
-      },
       {
         "date": "2026-11-19",
         "weights": {
@@ -32847,9 +33410,85 @@
         "accuracy": 30,
         "epoch": 128,
         "assetClass": "equity"
+      },
+      {
+        "date": "2026-12-10",
+        "weights": {
+          "Polymarket": 0.14264652056698449,
+          "Market Data": 0.1815448770306954,
+          "News Sentiment": 0.3902934870066604,
+          "X / Twitter": 0.28551511539565955
+        },
+        "classWeights": {
+          "equity": {
+            "Polymarket": 0.1420442508627207,
+            "Market Data": 0.1810496657420475,
+            "News Sentiment": 0.3906013455437598,
+            "X / Twitter": 0.28630473785147204
+          },
+          "crypto": {
+            "Polymarket": 0.13838812128200761,
+            "Market Data": 0.16552622300436132,
+            "News Sentiment": 0.41339709786225765,
+            "X / Twitter": 0.28268855785137337
+          },
+          "commodity": {
+            "Polymarket": 0.13198439984043475,
+            "Market Data": 0.18143808182731008,
+            "News Sentiment": 0.38976425263935294,
+            "X / Twitter": 0.2968132656929021
+          },
+          "index": {
+            "Polymarket": 0.12960435228827807,
+            "Market Data": 0.17184225645298373,
+            "News Sentiment": 0.40018794648083394,
+            "X / Twitter": 0.2983654447779041
+          }
+        },
+        "accuracy": 80,
+        "epoch": 129,
+        "assetClass": "equity"
+      },
+      {
+        "date": "2026-12-10",
+        "weights": {
+          "Polymarket": 0.1426465205669845,
+          "Market Data": 0.18154487703069544,
+          "News Sentiment": 0.3902934870066605,
+          "X / Twitter": 0.2855151153956596
+        },
+        "classWeights": {
+          "equity": {
+            "Polymarket": 0.14207432520184102,
+            "Market Data": 0.18107442138676064,
+            "News Sentiment": 0.3905860055075211,
+            "X / Twitter": 0.2862652479038772
+          },
+          "crypto": {
+            "Polymarket": 0.13847604102681355,
+            "Market Data": 0.1658371123963958,
+            "News Sentiment": 0.4129338438792473,
+            "X / Twitter": 0.2827530026975433
+          },
+          "commodity": {
+            "Polymarket": 0.1321912581527555,
+            "Market Data": 0.18144245749216897,
+            "News Sentiment": 0.3897796431287777,
+            "X / Twitter": 0.29658664122629785
+          },
+          "index": {
+            "Polymarket": 0.12985640937234172,
+            "Market Data": 0.17203547844727493,
+            "News Sentiment": 0.3999977256098509,
+            "X / Twitter": 0.2981103865705325
+          }
+        },
+        "accuracy": 80,
+        "epoch": 130,
+        "assetClass": "equity"
       }
     ],
-    "lastOptimizedDate": "2026-12-09"
+    "lastOptimizedDate": "2026-12-10"
   },
   "learnings": "Here are 3 concise rules to guide tomorrow's predictions, based on recent postmortems:\n\n*   **Confidence Thresholds for Predictions:**\n    *   **WIN Signals:** Only trust \"WIN\" predictions with a confidence level of 65% or higher. Any \"WIN\" prediction below 60% confidence must be reclassified as a \"LOSE\" prediction. \"WIN\" predictions between 60-64% confidence should be treated as \"HOLD\". (Synthesizes learnings from 10-23, 10-29, 10-30, and 11-03 regarding unreliable low-to-moderate conviction WINs and the pervasive WIN bias).\n    *   **LOSE Signals:** Only trust \"LOSE\" predictions with a confidence level of 50% or higher. \"LOSE\" predictions below 50% confidence should be treated as \"HOLD\". (Based on 11-03's adjustment to filter out ambiguous low-conviction LOSE signals, overriding earlier observations of low-conviction LOSE accuracy).\n\n*   **Brazilian-Linked Equities Override:** For any Brazilian-linked ticker (e.g., NU, PBR, VALE), any \"WIN\" prediction from the model must be automatically downgraded to a \"HOLD\" or \"SELL\" recommendation, regardless of its confidence level. This addresses a systemic blind spot identified on 10-27.\n\n*   **Volatility-Adjusted Filter for WINs:** Before acting on any \"WIN\" prediction, assess the stock's implied volatility or specific downside risk metrics. If these indicate high risk (as seen with GOOGL and CIFR on 10-28), downgrade the prediction to \"HOLD\" or \"AVOID\" to"
 }
