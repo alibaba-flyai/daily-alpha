@@ -17268,7 +17268,7 @@
         }
       ],
       "accuracy": 90,
-      "postmortem": ""
+      "postmortem": "1. **What worked:** The macro short bias was highly effective in capturing downward momentum, correctly predicting drops in deep-loss outliers like IREN (-16.95%) and CIFR (-14.62%).\n2. **What failed:** Treating GRAB as a standard loser ignored idiosyncratic bullish momentum, resulting in a costly miss when the stock surged 3.57%.\n3. **Adjustment:** Implement a hard volatility filter to automatically upgrade any stock showing positive relative strength (like GRAB's +3.57%) from a \"LOSE\" to a \"WIN\" prediction for tomorrow."
     },
     {
       "date": "2026-11-06",
@@ -17907,7 +17907,7 @@
         }
       ],
       "accuracy": 30,
-      "postmortem": ""
+      "postmortem": "1. The short bias successfully captured true downside momentum only on high-volatility setups like NFLX (-3.28%) and GRAB (-2.01%), where negative trend continuation held. \n2. The core mistake was applying a blanket bearish 50% confidence model to a surging market, missing massive upward breakouts in small-cap momentum plays like CIFR (+17.93%) and SPCX (+8.62%). \n3. For tomorrow, implement an immediate volatility filter that automatically halts short predictions on any asset showing pre-market relative strength exceeding +5%, directly preventing catastrophic misclassifications like the CIFR outlier."
     },
     {
       "date": "2026-11-10",
@@ -18546,7 +18546,7 @@
         }
       ],
       "accuracy": 40,
-      "postmortem": ""
+      "postmortem": "1. **What worked:** The bearish momentum signal correctly caught severe weakness in high-beta setups, successfully flagging deep pullbacks like HIMS (-16.61%) and IBRX (-5.13%).\n2. **The mistake:** Blindly assigning a 50% flat probability to all shorts failed to account for aggressive macro squeezes, leading to costly misses on strong upside momentum like MARA (+10.54%) and AVGO (+3.91%).\n3. **Adjustment for tomorrow:** Impose a strict volatility filter that automatically flips predictions to LONG for any stock showing pre-market relative strength exceeding +3.0% (e.g., MARA), rather than defaulting to short positions in surging sectors."
     },
     {
       "date": "2026-11-11",
@@ -19185,7 +19185,7 @@
         }
       ],
       "accuracy": 10,
-      "postmortem": ""
+      "postmortem": "1. The only correct prediction was **AAL** (predicted LOSE, actual DOWN -0.07%), where the weak-momentum signal successfully captured flat-to-negative drift in a stagnant asset. \n2. The critical mistake was applying a blanket bearish bias (all 50% LOSE) into a strong bull market, leading to catastrophic failures on high-beta momentum names like **CRWV** (+24.71%) and **HIMS** (+8.78%). \n3. For tomorrow, hard-code a market-regime filter that automatically invalidates short signals when major indices show positive momentum, preventing blind bearish bets against surging outliers."
     },
     {
       "date": "2026-11-12",
@@ -19824,7 +19824,7 @@
         }
       ],
       "accuracy": 90,
-      "postmortem": ""
+      "postmortem": "1. The bearish regime model worked exceptionally well during a broad market sell-off, correctly calling 9 out of 10 losers as deep drops like RGTI (-7.02%) and IREN (-6.53%) capitalized on widespread downward momentum. \n2. The primary mistake was treating AMZN as a consensus short (-50% confidence), failing to filter out idiosyncratic resilience as it managed to eke out a +0.48% gain against the market tide. \n3. For tomorrow, implement a relative-strength filter that automatically disqualifies mega-cap growth stocks like AMZN from short predictions if their intraday moving averages show positive divergence."
     },
     {
       "date": "2026-11-13",
@@ -20463,7 +20463,7 @@
         }
       ],
       "accuracy": 80,
-      "postmortem": ""
+      "postmortem": "1. **The Pattern that Worked:** The blanket bearish bias captured a broad-market pullback, successfully riding momentum on high-beta names like AVGO (-4.76%) and WULF (-3.22%). \n2. **The Key Mistake:** Applying a uniform \"LOSE\" prediction failed to filter out resilient large-cap tech and idiosyncratic strength, getting caught offside by AAPL (+0.39%) and BBD (+2.39%).\n3. **Adjustment for Tomorrow:** Implement a relative-strength filter to exempt tickers showing positive intraday momentum from automatic short/lose signals, preventing losses on outliers like BBD."
     },
     {
       "date": "2026-11-14",
@@ -21102,7 +21102,7 @@
         }
       ],
       "accuracy": 80,
-      "postmortem": ""
+      "postmortem": "1. The bearish bias successfully captured a weak market, correctly predicting declines for deeply red stocks like INTC (-7.02%) and NOK (-4.71%). \n2. The flat 50% threshold was too indiscriminate, falsely labeling mildly bullish outliers like T (+0.81%) and AAL (+0.53%) as losers. \n3. Raise the short-entry probability threshold above 50% and integrate a momentum filter to filter out stocks showing positive intraday reversal signals like T."
     },
     {
       "date": "2026-11-17",
@@ -21741,7 +21741,7 @@
         }
       ],
       "accuracy": 90,
-      "postmortem": ""
+      "postmortem": "1. The core macro-bearish signal worked exceptionally well, successfully capturing broad market downside across 90% of the basket, notably predicting steep drops in high-beta names like IREN (-3.57%) and TU (-3.24%). \n2. The primary mistake was treating CRWV as a uniform short; its flat-to-positive drift (+0.02%) highlights a failure to filter out idiosyncratic intraday momentum against a weak sector trend. \n3. For tomorrow, implement a strict relative-strength filter to automatically discard short candidates showing positive micro-momentum, preventing outliers like CRWV from breaking an otherwise robust directional thesis."
     },
     {
       "date": "2026-11-18",
@@ -22380,7 +22380,7 @@
         }
       ],
       "accuracy": 90,
-      "postmortem": ""
+      "postmortem": "1. The bearish bias successfully captured a broad market pullback, correctly predicting downward movement for low-conviction names like ACHR (-8.24%) and IREN (-3.57%).\n2. The primary mistake was applying a blanket short signal during idiosyncratic strength, failing to anticipate AMZN's powerful 3.82% upside divergence.\n3. For tomorrow, implement a relative strength filter to automatically exclude any stock with a 5-day momentum exceeding +2% from receiving a \"LOSE\" prediction."
     },
     {
       "date": "2026-11-19",
@@ -23019,7 +23019,7 @@
         }
       ],
       "accuracy": 100,
-      "postmortem": ""
+      "postmortem": "1. **The Pattern Right:** The bearish macro filter successfully captured a broad market sell-off, correctly predicting negative returns for high-beta and mega-cap names alike, ranging from modest drops like NOK (-1.19%) to severe liquidations in SLS (-17.21%). \n2. **The Mistake:** Assigning a uniform 50% confidence/magnitude to every prediction failed to capture the dispersion in downside volatility—grossly underestimating the collapse in SLS (-17.21%) while over-allocating certainty to mild pullbacks like NOK (-1.19%).\n3. **The Adjustment:** Implement a volatility-weighted sizing model tomorrow that scales short exposure based on 14-day ATR, ensuring high-beta names like SLS receive aggressive downside weights while low-beta laggards like NOK are filtered out entirely."
     },
     {
       "date": "2026-11-20",
@@ -23658,7 +23658,7 @@
         }
       ],
       "accuracy": 100,
-      "postmortem": ""
+      "postmortem": "1. **The Winning Signal:** The macro short bias was 100% correct, successfully capturing severe downside momentum across high-beta tech and crypto proxies like IREN (-17.97%) and NVDA (-14.01%).\n2. **The Misleading Signal:** Assigning a flat 50% confidence to every asset completely missed the magnitude of divergence; defensive names like AAPL (-1.90%) fell marginally, while heavily shorted growth stocks like CRWV (-12.02%) plunged violently. \n3. **Tomorrow's Adjustment:** Implement volatility-adjusted sizing to differentiate high-beta liquidations (e.g., shorting IREN with 80% confidence) from mild pullbacks (e.g., reducing AAPL exposure to 20%)."
     },
     {
       "date": "2026-11-21",
@@ -24297,7 +24297,7 @@
         }
       ],
       "accuracy": 10,
-      "postmortem": ""
+      "postmortem": "1. The only correct call was ANT down (-1.43%), meaning our sole working signal was a bearish continuation filter in a contracting name. \n2. The critical mistake was applying a flat 50% \"LOSE\" threshold across a strong broad-market rally, completely missing massive upside momentum like IREN (+23.86%) and INTC (+16.34%). \n3. For tomorrow, I will implement a momentum threshold that immediately flips predictions to \"UP\" for any asset showing pre-market relative strength exceeding +2%."
     },
     {
       "date": "2026-11-24",
@@ -24936,7 +24936,7 @@
         }
       ],
       "accuracy": 70,
-      "postmortem": ""
+      "postmortem": "1. The bearish momentum signal worked exceptionally well on high-beta crypto miners like IREN (-11.54%) and WULF (-8.25%), where heavy downside pressure was correctly anticipated.\n2. The blanket bearish stance failed on mega-cap resilience and defensive yield, as AAPL (+1.43%) and T (+2.60%) easily overpowered the macro headwinds.\n3. For tomorrow, introduce a relative strength filter to exempt stocks with positive market-cap weightings or defensive catalysts, rather than blanket-shorting names like AAPL."
     },
     {
       "date": "2026-11-25",
@@ -25575,7 +25575,7 @@
         }
       ],
       "accuracy": 30,
-      "postmortem": ""
+      "postmortem": "1. The short bias successfully captured momentum continuation in downside volatility, accurately predicting drops in NVDA (-3.91%) and AMD (-1.75%). \n2. The core mistake was applying a blanket bearish model to an overwhelmingly bullish market, getting heavily penalized by sharp rallies in high-beta names like BBD (+6.11%) and CDE (+5.00%). \n3. For tomorrow, implement a market-regime filter that halts short predictions on any asset showing pre-market relative strength above +1.0%."
     },
     {
       "date": "2026-11-26",
@@ -26214,7 +26214,7 @@
         }
       ],
       "accuracy": 100,
-      "postmortem": ""
+      "postmortem": "1. **The Pattern Right:** The bearish macro signal successfully captured broad market liquidation, correctly anticipating downside across all 10 assets (e.g., GOOGL, NVDA, and AAL) as they all printed 0.00% or lower.\n2. **The Mistake:** Assigning a flat 50% confidence floor to every asset failed to differentiate magnitude, treating high-beta names like NVDA and CIFR the same as defensive or low-liquidity plays. \n3. **Tomorrow's Adjustment:** Implement dynamic sizing by scaling confidence down to 35% for low-beta large caps like GOOGL, while increasing short conviction to 65% for high-beta volatility traps like CIFR."
     },
     {
       "date": "2026-11-27",
@@ -26853,7 +26853,7 @@
         }
       ],
       "accuracy": 0,
-      "postmortem": ""
+      "postmortem": "1. Zero signals worked correctly yesterday, meaning the core directional filter failed entirely across the board.\n2. The key mistake was relying on a uniform bearish bias (50% LOSE) during a broad market rally where tickers like SNDK (+15.96%) and STLA (+6.28%) surged. \n3. For tomorrow, discard the blanket short bias and implement a momentum filter that forces long positions when large-cap indices open with positive overnight futures."
     },
     {
       "date": "2026-11-28",
@@ -27492,7 +27492,7 @@
         }
       ],
       "accuracy": 20,
-      "postmortem": ""
+      "postmortem": "1. The key pattern that worked was identifying downside momentum in Latin American energy and staples, successfully capturing PBR (-0.42%) and ABEV (-1.39%). \n2. The key mistake was applying a blanket bearish bias (all 50% confidence \"LOSE\") in a strong risk-on macro environment, completely missing massive bullish rallies in high-beta assets like IREN (+9.40%) and SNDK (+5.24%). \n3. For tomorrow, implement a market-regime filter that automatically blocks short predictions when the broader tech and crypto sectors show pre-market strength, preventing repeat misses on momentum plays like IREN."
     },
     {
       "date": "2026-12-01",
@@ -28131,7 +28131,7 @@
         }
       ],
       "accuracy": 70,
-      "postmortem": ""
+      "postmortem": "1. The key pattern that worked was capturing downside momentum on weak liquid names like AAL (-3.71%) and GRAB (-2.10%). \n2. The key mistake was applying a blanket bearish bias to resilient large caps and growth stocks, causing us to miss upside surges in GEN (+3.07%) and STLA (+1.22%). \n3. For tomorrow, we will introduce a relative strength filter to exempt stocks showing positive intraday reversal signals from blanket short predictions."
     },
     {
       "date": "2026-12-02",
@@ -28770,7 +28770,7 @@
         }
       ],
       "accuracy": 20,
-      "postmortem": ""
+      "postmortem": "1. The key pattern that worked was identifying downside momentum in heavily pressured assets, successfully capturing the drops in WULF (-1.59%) and AMZN (-1.57%). \n2. The critical mistake was applying a blanket bearish bias (50% confidence LOSE) into a strong bull market, leading to complete failure on high-beta upside movers like SNDK (+15.46%) and ANT (+8.51%). \n3. For tomorrow, implement an absolute directional filter that halts short predictions on any asset showing pre-market relative strength greater than +1.0%."
     },
     {
       "date": "2026-12-03",
@@ -29409,7 +29409,7 @@
         }
       ],
       "accuracy": 90,
-      "postmortem": ""
+      "postmortem": "1. The key pattern that worked was capturing a broad market sell-off, correctly predicting \"LOSE\" on 9 out of 10 heavily beaten-down assets led by steep drops in crypto miners like WULF (-14.26%) and MARA (-13.32%).\n2. The key mistake was relying on a blanket bearish bias (50% threshold) that ignored idiosyncratic momentum, failing to anticipate F surging +6.38% against the downward trend.\n3. For tomorrow, implement a momentum filter that overrides automatic \"LOSE\" predictions on any stock showing greater than +5% relative strength, specifically to prevent false negatives on unexpected green outliers like F."
     },
     {
       "date": "2026-12-05",
@@ -30048,7 +30048,7 @@
         }
       ],
       "accuracy": 80,
-      "postmortem": ""
+      "postmortem": "1. **What worked:** The bearish macro signal successfully captured a broad market sell-off, correctly predicting drops in high-beta names like SNDK (-11.35%) and INTC (-4.91%). \n2. **The mistake:** Treating low-conviction (50%) setups as blanket shorts failed to filter out range-bound stocks showing minor positive drift, such as IONQ (+0.71%) and CDE (+0.30%).\n3. **Adjustment for tomorrow:** Implement a strict relative-volume filter to discard 50% confidence short predictions on any asset showing positive pre-market momentum."
     },
     {
       "date": "2026-12-08",
@@ -30687,7 +30687,7 @@
         }
       ],
       "accuracy": 70,
-      "postmortem": ""
+      "postmortem": "1. The bearish bias successfully captured the broader market pullback, correctly predicting the negative drift in low-conviction names like SNDK (-1.35%) and BMNR (-1.60%). \n2. The primary mistake was applying a blanket \"lose\" signal to high-momentum or volatile outliers like SPCX (+5.40%), which completely decoupled from the bearish trend. \n3. For tomorrow, incorporate a volatility filter to automatically upgrade tickers showing aggressive positive momentum—such as SPCX (+5.40%)—to \"win\" rather than defaulting to a losing stance."
     },
     {
       "date": "2026-12-09",
@@ -31326,7 +31326,7 @@
         }
       ],
       "accuracy": 30,
-      "postmortem": ""
+      "postmortem": "1. **What worked:** The short bias correctly captured downside continuation in weak, structurally impaired equities like T (-2.45%) and F (-2.29%). \n2. **The mistake:** Blindly assigning a flat 50% \"LOSE\" probability across the board ignored positive momentum, causing catastrophic failures on high-beta names like IREN (+7.04%) and INTC (+3.97%) that aggressively short-squeezed.\n3. **Adjustment for tomorrow:** Implement a volatility filter that automatically halts short predictions on any asset showing intraday momentum greater than +2.0% (such as CDE at +2.94%)."
     },
     {
       "date": "2026-12-10",
@@ -31965,7 +31965,7 @@
         }
       ],
       "accuracy": 80,
-      "postmortem": ""
+      "postmortem": "1. The short-side signal effectively captured extreme downside momentum, successfully predicting steep drops in high-beta tech and crypto miners like WULF (-8.85%) and INTC (-7.42%). \n2. The primary mistake was a blanket bearish bias that failed to account for idiosyncratic green shoots in defensive and rebounding growth names, leading to misses on T (+0.63%) and RIVN (+1.85%). \n3. For tomorrow, implement a sector-specific filter that upgrades predictions to \"WIN\" for beaten-down growth tickers showing positive relative strength (like RIVN's +1.85%) rather than blindly shorting the entire watchlist."
     },
     {
       "date": "2026-12-11",
@@ -32271,6 +32271,645 @@
           ]
         }
       ],
+      "results": [
+        {
+          "symbol": "SOFI",
+          "name": "SoFi Technologies, Inc.",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 12.65,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ],
+          "priceAtClose": 12.74,
+          "actualWin": true,
+          "correct": false
+        },
+        {
+          "symbol": "HL",
+          "name": "Hecla Mining Company",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 12.33,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ],
+          "priceAtClose": 12.14,
+          "actualWin": false,
+          "correct": true
+        },
+        {
+          "symbol": "AES",
+          "name": "The AES Corporation",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 15.04,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ],
+          "priceAtClose": 15.04,
+          "actualWin": false,
+          "correct": true
+        },
+        {
+          "symbol": "STLA",
+          "name": "Stellantis N.V.",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 3.22,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ],
+          "priceAtClose": 3.34,
+          "actualWin": true,
+          "correct": false
+        },
+        {
+          "symbol": "AVGO",
+          "name": "Broadcom Inc.",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 322.66,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ],
+          "priceAtClose": 350.8,
+          "actualWin": true,
+          "correct": false
+        },
+        {
+          "symbol": "F",
+          "name": "Ford Motor Company",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 11.41,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ],
+          "priceAtClose": 11.67,
+          "actualWin": true,
+          "correct": false
+        },
+        {
+          "symbol": "LYG",
+          "name": "Lloyds Banking Group Plc",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 4.72,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ],
+          "priceAtClose": 4.68,
+          "actualWin": false,
+          "correct": true
+        },
+        {
+          "symbol": "MU",
+          "name": "Micron Technology, Inc.",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 709.77,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ],
+          "priceAtClose": 756.75,
+          "actualWin": true,
+          "correct": false
+        },
+        {
+          "symbol": "RIG",
+          "name": "Transocean Ltd (Switzerland)",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 4.8,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ],
+          "priceAtClose": 4.47,
+          "actualWin": false,
+          "correct": true
+        },
+        {
+          "symbol": "NU",
+          "name": "Nu Holdings Ltd.",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 12.23,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ],
+          "priceAtClose": 12.62,
+          "actualWin": true,
+          "correct": false
+        }
+      ],
+      "accuracy": 40,
+      "postmortem": "1. The key pattern that worked was identifying downside momentum in weak macro or cyclical setups, successfully capturing drops in stocks like RIG (-6.88%) and HL (-1.54%). \n2. The critical mistake was applying a blanket bearish bias (50% confidence on all \"LOSE\" predictions) during a strong market rally, completely missing massive upside surges in AVGO (+8.72%) and MU (+6.62%). \n3. For tomorrow, I will implement a volatility filter to override short positions when a stock's recent relative strength indicates a high-beta breakout, preventing me from shorting momentum leaders like AVGO."
+    },
+    {
+      "date": "2026-12-12",
+      "predictions": [
+        {
+          "symbol": "HL",
+          "name": "Hecla Mining Company",
+          "predictedWinRate": 52,
+          "predictedWin": true,
+          "priceAtPrediction": 12.14,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 54,
+              "bullish": true
+            },
+            {
+              "source": "News Sentiment",
+              "score": 51,
+              "bullish": true
+            },
+            {
+              "source": "X / Twitter",
+              "score": 49,
+              "bullish": false
+            }
+          ]
+        },
+        {
+          "symbol": "AAL",
+          "name": "American Airlines Group, Inc.",
+          "predictedWinRate": 48,
+          "predictedWin": false,
+          "priceAtPrediction": 12.92,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 45,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 47,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 46,
+              "bullish": false
+            }
+          ]
+        },
+        {
+          "symbol": "AES",
+          "name": "The AES Corporation",
+          "predictedWinRate": 51,
+          "predictedWin": true,
+          "priceAtPrediction": 15.04,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 52,
+              "bullish": true
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 51,
+              "bullish": true
+            }
+          ]
+        },
+        {
+          "symbol": "NOK",
+          "name": "Nokia Corporation Sponsored",
+          "predictedWinRate": 49,
+          "predictedWin": false,
+          "priceAtPrediction": 7.47,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 48,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 49,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 49,
+              "bullish": false
+            }
+          ]
+        },
+        {
+          "symbol": "TEVA",
+          "name": "Teva Pharmaceutical Industries ",
+          "predictedWinRate": 54,
+          "predictedWin": true,
+          "priceAtPrediction": 37.24,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 55,
+              "bullish": true
+            },
+            {
+              "source": "Market Data",
+              "score": 53,
+              "bullish": true
+            },
+            {
+              "source": "News Sentiment",
+              "score": 56,
+              "bullish": true
+            },
+            {
+              "source": "X / Twitter",
+              "score": 52,
+              "bullish": true
+            }
+          ]
+        },
+        {
+          "symbol": "INTC",
+          "name": "Intel Corporation",
+          "predictedWinRate": 46,
+          "predictedWin": false,
+          "priceAtPrediction": 54.65,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 44,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 47,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 45,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 48,
+              "bullish": false
+            }
+          ]
+        },
+        {
+          "symbol": "F",
+          "name": "Ford Motor Company",
+          "predictedWinRate": 50,
+          "predictedWin": false,
+          "priceAtPrediction": 11.67,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 49,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 51,
+              "bullish": true
+            }
+          ]
+        },
+        {
+          "symbol": "SOFI",
+          "name": "SoFi Technologies, Inc.",
+          "predictedWinRate": 53,
+          "predictedWin": true,
+          "priceAtPrediction": 12.74,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 54,
+              "bullish": true
+            },
+            {
+              "source": "Market Data",
+              "score": 52,
+              "bullish": true
+            },
+            {
+              "source": "News Sentiment",
+              "score": 55,
+              "bullish": true
+            },
+            {
+              "source": "X / Twitter",
+              "score": 53,
+              "bullish": true
+            }
+          ]
+        },
+        {
+          "symbol": "VALE",
+          "name": "VALE S.A.",
+          "predictedWinRate": 47,
+          "predictedWin": false,
+          "priceAtPrediction": 10.08,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 46,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 48,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 47,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 45,
+              "bullish": false
+            }
+          ]
+        },
+        {
+          "symbol": "NU",
+          "name": "Nu Holdings Ltd.",
+          "predictedWinRate": 56,
+          "predictedWin": true,
+          "priceAtPrediction": 12.62,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 58,
+              "bullish": true
+            },
+            {
+              "source": "Market Data",
+              "score": 55,
+              "bullish": true
+            },
+            {
+              "source": "News Sentiment",
+              "score": 57,
+              "bullish": true
+            },
+            {
+              "source": "X / Twitter",
+              "score": 54,
+              "bullish": true
+            }
+          ]
+        }
+      ],
       "results": null,
       "accuracy": null
     }
@@ -32285,144 +32924,68 @@
     "classDeltas": {
       "equity": {
         "delta": {
-          "Polymarket": 0.19079409602453465,
-          "Market Data": 0.1922186795397256,
-          "News Sentiment": 0.19556264711345162,
-          "X / Twitter": 0.19743729435628696
+          "Polymarket": 0.15320776234555883,
+          "Market Data": 0.15449344896801864,
+          "News Sentiment": 0.15751137970330636,
+          "X / Twitter": 0.15920324883996528
         },
-        "epoch": 104,
+        "epoch": 106,
         "effectiveWeights": {
-          "Polymarket": 0.14207432520184102,
-          "Market Data": 0.18107442138676064,
-          "News Sentiment": 0.3905860055075211,
-          "X / Twitter": 0.2862652479038772
+          "Polymarket": 0.14213004880574417,
+          "Market Data": 0.18112028260043722,
+          "News Sentiment": 0.3905575733759669,
+          "X / Twitter": 0.28619209521785155
         }
       },
       "crypto": {
         "delta": {
-          "Polymarket": 0.002355395584038711,
-          "Market Data": -0.05846906365825555,
-          "News Sentiment": 0.08841616877816096,
-          "X / Twitter": 0.022306523133132566
+          "Polymarket": 0.0022621219189107784,
+          "Market Data": -0.05615368873738863,
+          "News Sentiment": 0.08491488849454577,
+          "X / Twitter": 0.021423184817060518
         },
         "epoch": 16,
         "effectiveWeights": {
-          "Polymarket": 0.13847604102681355,
-          "Market Data": 0.1658371123963958,
-          "News Sentiment": 0.4129338438792473,
-          "X / Twitter": 0.2827530026975433
+          "Polymarket": 0.1386463356261416,
+          "Market Data": 0.16644147159210373,
+          "News Sentiment": 0.41203504659218526,
+          "X / Twitter": 0.28287714618956933
         }
       },
       "commodity": {
         "delta": {
-          "Polymarket": -0.02664238959755489,
-          "Market Data": 0.048913182376711016,
-          "News Sentiment": 0.04816007198125051,
-          "X / Twitter": 0.08752191476621764
+          "Polymarket": -0.025587350969491714,
+          "Market Data": 0.04697622035459326,
+          "News Sentiment": 0.046252933130792984,
+          "X / Twitter": 0.08405604694147542
         },
         "epoch": 5,
         "effectiveWeights": {
-          "Polymarket": 0.1321912581527555,
-          "Market Data": 0.18144245749216897,
-          "News Sentiment": 0.3897796431287777,
-          "X / Twitter": 0.29658664122629785
+          "Polymarket": 0.13259338296792256,
+          "Market Data": 0.18145069051202403,
+          "News Sentiment": 0.38980895469292826,
+          "X / Twitter": 0.29614697182712507
         }
       },
       "index": {
         "delta": {
-          "Polymarket": -0.025023781729469757,
-          "Market Data": 0.015114453600976033,
-          "News Sentiment": 0.0934764817412848,
-          "X / Twitter": 0.11208547888684876
+          "Polymarket": -0.024032839972982754,
+          "Market Data": 0.014515921238377381,
+          "News Sentiment": 0.08977481306432991,
+          "X / Twitter": 0.10764689392292955
         },
         "epoch": 5,
         "effectiveWeights": {
-          "Polymarket": 0.12985640937234172,
-          "Market Data": 0.17203547844727493,
-          "News Sentiment": 0.3999977256098509,
-          "X / Twitter": 0.2981103865705325
+          "Polymarket": 0.13034652235470254,
+          "Market Data": 0.17241052659345207,
+          "News Sentiment": 0.399627720388265,
+          "X / Twitter": 0.2976152306635805
         }
       }
     },
-    "epoch": 130,
-    "weightLR": 0.026311740579210877,
+    "epoch": 132,
+    "weightLR": 0.026111648393354676,
     "history": [
-      {
-        "date": "2026-11-19",
-        "weights": {
-          "Polymarket": 0.14264652056698454,
-          "Market Data": 0.1815448770306954,
-          "News Sentiment": 0.3902934870066604,
-          "X / Twitter": 0.2855151153956596
-        },
-        "classWeights": {
-          "equity": {
-            "Polymarket": 0.14012525176172735,
-            "Market Data": 0.17946409083913198,
-            "News Sentiment": 0.39157293028376056,
-            "X / Twitter": 0.2888377271153801
-          },
-          "crypto": {
-            "Polymarket": 0.13496861570592658,
-            "Market Data": 0.15399192332829628,
-            "News Sentiment": 0.43103343345200984,
-            "X / Twitter": 0.2800060275137673
-          },
-          "commodity": {
-            "Polymarket": 0.12430738450888133,
-            "Market Data": 0.1812054313002795,
-            "News Sentiment": 0.3890370020809002,
-            "X / Twitter": 0.30545018210993896
-          },
-          "index": {
-            "Polymarket": 0.1202831659218215,
-            "Market Data": 0.16453000681837943,
-            "News Sentiment": 0.40718671213448737,
-            "X / Twitter": 0.3080001151253117
-          }
-        },
-        "accuracy": 100,
-        "epoch": 101,
-        "assetClass": "equity"
-      },
-      {
-        "date": "2026-11-19",
-        "weights": {
-          "Polymarket": 0.14264652056698454,
-          "Market Data": 0.1815448770306954,
-          "News Sentiment": 0.3902934870066604,
-          "X / Twitter": 0.2855151153956596
-        },
-        "classWeights": {
-          "equity": {
-            "Polymarket": 0.14025062157034637,
-            "Market Data": 0.1795680369059249,
-            "News Sentiment": 0.3915098952554453,
-            "X / Twitter": 0.28867144626828334
-          },
-          "crypto": {
-            "Polymarket": 0.13513003611704189,
-            "Market Data": 0.15451341662385548,
-            "News Sentiment": 0.43021653315609054,
-            "X / Twitter": 0.28014001410301215
-          },
-          "commodity": {
-            "Polymarket": 0.12465466230902807,
-            "Market Data": 0.1812190206942857,
-            "News Sentiment": 0.38907670606643446,
-            "X / Twitter": 0.3050496109302517
-          },
-          "index": {
-            "Polymarket": 0.12070331257685445,
-            "Market Data": 0.16486676079833543,
-            "News Sentiment": 0.40687289882554273,
-            "X / Twitter": 0.3075570277992674
-          }
-        },
-        "accuracy": 100,
-        "epoch": 102,
-        "assetClass": "equity"
-      },
       {
         "date": "2026-11-20",
         "weights": {
@@ -33486,9 +34049,85 @@
         "accuracy": 80,
         "epoch": 130,
         "assetClass": "equity"
+      },
+      {
+        "date": "2026-12-11",
+        "weights": {
+          "Polymarket": 0.1426465205669845,
+          "Market Data": 0.18154487703069544,
+          "News Sentiment": 0.3902934870066605,
+          "X / Twitter": 0.2855151153956596
+        },
+        "classWeights": {
+          "equity": {
+            "Polymarket": 0.14210289964201117,
+            "Market Data": 0.18109793973392158,
+            "News Sentiment": 0.3905714273145808,
+            "X / Twitter": 0.28622773330948637
+          },
+          "crypto": {
+            "Polymarket": 0.13856209880109918,
+            "Market Data": 0.16614216133160473,
+            "News Sentiment": 0.412479888982128,
+            "X / Twitter": 0.2828158508851682
+          },
+          "commodity": {
+            "Polymarket": 0.13239422988049768,
+            "Market Data": 0.18144665808686788,
+            "News Sentiment": 0.38979453808320386,
+            "X / Twitter": 0.2963645739494306
+          },
+          "index": {
+            "Polymarket": 0.13010377267038825,
+            "Market Data": 0.17222487703550454,
+            "News Sentiment": 0.3998110028095018,
+            "X / Twitter": 0.2978603474846053
+          }
+        },
+        "accuracy": 40,
+        "epoch": 131,
+        "assetClass": "equity"
+      },
+      {
+        "date": "2026-12-11",
+        "weights": {
+          "Polymarket": 0.1426465205669845,
+          "Market Data": 0.18154487703069544,
+          "News Sentiment": 0.3902934870066605,
+          "X / Twitter": 0.2855151153956596
+        },
+        "classWeights": {
+          "equity": {
+            "Polymarket": 0.14213004880574417,
+            "Market Data": 0.18112028260043722,
+            "News Sentiment": 0.3905575733759669,
+            "X / Twitter": 0.28619209521785155
+          },
+          "crypto": {
+            "Polymarket": 0.1386463356261416,
+            "Market Data": 0.16644147159210373,
+            "News Sentiment": 0.41203504659218526,
+            "X / Twitter": 0.28287714618956933
+          },
+          "commodity": {
+            "Polymarket": 0.13259338296792256,
+            "Market Data": 0.18145069051202403,
+            "News Sentiment": 0.38980895469292826,
+            "X / Twitter": 0.29614697182712507
+          },
+          "index": {
+            "Polymarket": 0.13034652235470254,
+            "Market Data": 0.17241052659345207,
+            "News Sentiment": 0.399627720388265,
+            "X / Twitter": 0.2976152306635805
+          }
+        },
+        "accuracy": 40,
+        "epoch": 132,
+        "assetClass": "equity"
       }
     ],
-    "lastOptimizedDate": "2026-12-10"
+    "lastOptimizedDate": "2026-12-11"
   },
-  "learnings": "Here are 3 concise rules to guide tomorrow's predictions, based on recent postmortems:\n\n*   **Confidence Thresholds for Predictions:**\n    *   **WIN Signals:** Only trust \"WIN\" predictions with a confidence level of 65% or higher. Any \"WIN\" prediction below 60% confidence must be reclassified as a \"LOSE\" prediction. \"WIN\" predictions between 60-64% confidence should be treated as \"HOLD\". (Synthesizes learnings from 10-23, 10-29, 10-30, and 11-03 regarding unreliable low-to-moderate conviction WINs and the pervasive WIN bias).\n    *   **LOSE Signals:** Only trust \"LOSE\" predictions with a confidence level of 50% or higher. \"LOSE\" predictions below 50% confidence should be treated as \"HOLD\". (Based on 11-03's adjustment to filter out ambiguous low-conviction LOSE signals, overriding earlier observations of low-conviction LOSE accuracy).\n\n*   **Brazilian-Linked Equities Override:** For any Brazilian-linked ticker (e.g., NU, PBR, VALE), any \"WIN\" prediction from the model must be automatically downgraded to a \"HOLD\" or \"SELL\" recommendation, regardless of its confidence level. This addresses a systemic blind spot identified on 10-27.\n\n*   **Volatility-Adjusted Filter for WINs:** Before acting on any \"WIN\" prediction, assess the stock's implied volatility or specific downside risk metrics. If these indicate high risk (as seen with GOOGL and CIFR on 10-28), downgrade the prediction to \"HOLD\" or \"AVOID\" to"
+  "learnings": "Based on the postmortem data, here are the core rules to govern tomorrow's predictions:\n\n* **Trust the Short-Side Signal on Weak, High-Beta Assets:** The bearish bias successfully captures downside continuation and steep drops in structurally impaired or heavily pressured high-beta names (e.g., WULF, INTC, RIG, F). Trust this signal when broader market macro is weak, but strictly restrict it to assets already showing confirmed downward momentum.\n* **Enforce a Hard Volatility/Momentum Filter to Override Short Positions:** Never apply a blanket bearish bias or 50% \"LOSE\" confidence across the board. Implement an absolute override that automatically halts or upgrades short predictions to \"WIN\" for any asset exhibiting pre-market relative strength or intraday momentum greater than **+1.0% to +2.0%** (e.g., AVGO, F, SPCX, IREN), preventing catastrophic short-squeeze failures during bull surges.\n* **Distrust Flat 50% Confidence on Range-Bound or Green Shoots:** Treating low-conviction (50%) setups as blanket shorts consistently fails on idiosyncratic green shoots, defensive names, and minor positive-drift stocks (e.g., T, RIVN, IONQ). Discard or invert 50% short predictions on any asset showing pre-market positive drift unless backed by heavy relative volume to the downside."
 }
