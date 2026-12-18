@@ -35161,6 +35161,313 @@
       ],
       "accuracy": 70,
       "postmortem": "1. **What worked:** The bullish momentum signal successfully captured high-beta breakouts, correctly predicting winners like MSTR (+9.64%) and CRWV (+9.44%) where strong upward momentum outweighed lower confidence scores (52-56%).\n2. **What failed:** The mean-reversion/bearish filter misfired in a surging bull market, incorrectly betting against high-volatility short candidates like AG (+6.20%) and RIG (+6.62%) that rallied aggressively alongside the broader tape.\n3. **Adjustment for tomorrow:** Impose a market-regime filter that automatically flips \"LOSE\" signals to neutral or pass when underlying equities show pre-market relative strength above +3%, preventing us from shorting momentum leaders like AG and RIG."
+    },
+    {
+      "date": "2026-12-18",
+      "predictions": [
+        {
+          "symbol": "NVDA",
+          "name": "NVIDIA Corporation",
+          "predictedWinRate": 58,
+          "predictedWin": true,
+          "priceAtPrediction": 141.22,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 60,
+              "bullish": true
+            },
+            {
+              "source": "Market Data",
+              "score": 65,
+              "bullish": true
+            },
+            {
+              "source": "News Sentiment",
+              "score": 62,
+              "bullish": true
+            },
+            {
+              "source": "X / Twitter",
+              "score": 55,
+              "bullish": true
+            }
+          ]
+        },
+        {
+          "symbol": "SNDK",
+          "name": "Sandisk Corporation",
+          "predictedWinRate": 52,
+          "predictedWin": true,
+          "priceAtPrediction": 92.32,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 54,
+              "bullish": true
+            },
+            {
+              "source": "News Sentiment",
+              "score": 51,
+              "bullish": true
+            },
+            {
+              "source": "X / Twitter",
+              "score": 49,
+              "bullish": false
+            }
+          ]
+        },
+        {
+          "symbol": "AAPL",
+          "name": "Apple Inc.",
+          "predictedWinRate": 54,
+          "predictedWin": true,
+          "priceAtPrediction": 337.76,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 52,
+              "bullish": true
+            },
+            {
+              "source": "Market Data",
+              "score": 58,
+              "bullish": true
+            },
+            {
+              "source": "News Sentiment",
+              "score": 55,
+              "bullish": true
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ]
+        },
+        {
+          "symbol": "ROIV",
+          "name": "Roivant Sciences Ltd.",
+          "predictedWinRate": 49,
+          "predictedWin": false,
+          "priceAtPrediction": 41.68,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 45,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 48,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 52,
+              "bullish": true
+            }
+          ]
+        },
+        {
+          "symbol": "GM",
+          "name": "General Motors Company",
+          "predictedWinRate": 51,
+          "predictedWin": true,
+          "priceAtPrediction": 85.1,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 53,
+              "bullish": true
+            },
+            {
+              "source": "News Sentiment",
+              "score": 50,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 48,
+              "bullish": false
+            }
+          ]
+        },
+        {
+          "symbol": "SKYD",
+          "name": "Skydance Corporation",
+          "predictedWinRate": 46,
+          "predictedWin": false,
+          "priceAtPrediction": 8.35,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 42,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 48,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 45,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 44,
+              "bullish": false
+            }
+          ]
+        },
+        {
+          "symbol": "ANT",
+          "name": "Anthropic, PBC",
+          "predictedWinRate": 61,
+          "predictedWin": true,
+          "priceAtPrediction": 155.07,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 65,
+              "bullish": true
+            },
+            {
+              "source": "Market Data",
+              "score": 60,
+              "bullish": true
+            },
+            {
+              "source": "News Sentiment",
+              "score": 63,
+              "bullish": true
+            },
+            {
+              "source": "X / Twitter",
+              "score": 58,
+              "bullish": true
+            }
+          ]
+        },
+        {
+          "symbol": "BB",
+          "name": "BlackBerry Limited",
+          "predictedWinRate": 48,
+          "predictedWin": false,
+          "priceAtPrediction": 12.72,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 47,
+              "bullish": false
+            },
+            {
+              "source": "Market Data",
+              "score": 49,
+              "bullish": false
+            },
+            {
+              "source": "News Sentiment",
+              "score": 46,
+              "bullish": false
+            },
+            {
+              "source": "X / Twitter",
+              "score": 50,
+              "bullish": false
+            }
+          ]
+        },
+        {
+          "symbol": "NFLX",
+          "name": "Netflix, Inc.",
+          "predictedWinRate": 56,
+          "predictedWin": true,
+          "priceAtPrediction": 61.53,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 55,
+              "bullish": true
+            },
+            {
+              "source": "Market Data",
+              "score": 59,
+              "bullish": true
+            },
+            {
+              "source": "News Sentiment",
+              "score": 57,
+              "bullish": true
+            },
+            {
+              "source": "X / Twitter",
+              "score": 53,
+              "bullish": true
+            }
+          ]
+        },
+        {
+          "symbol": "MU",
+          "name": "Micron Technology, Inc.",
+          "predictedWinRate": 59,
+          "predictedWin": true,
+          "priceAtPrediction": 806.37,
+          "assetClass": "equity",
+          "sourceScores": [
+            {
+              "source": "Polymarket",
+              "score": 62,
+              "bullish": true
+            },
+            {
+              "source": "Market Data",
+              "score": 64,
+              "bullish": true
+            },
+            {
+              "source": "News Sentiment",
+              "score": 60,
+              "bullish": true
+            },
+            {
+              "source": "X / Twitter",
+              "score": 56,
+              "bullish": true
+            }
+          ]
+        }
+      ],
+      "results": null,
+      "accuracy": null
     }
   ],
   "optimizationState": {
@@ -36378,5 +36685,5 @@
     ],
     "lastOptimizedDate": "2026-12-17"
   },
-  "learnings": "Based on the recent daily postmortems, apply the following strict operational rules for tomorrow's predictions:\n\n*   **Enforce a strict confidence threshold for bullish signals:** Require a probability above 55% before issuing a `WIN` prediction. Do not take marginal bullish positions in the 51–56% range, as these consistently generate false positives in volatile or flat tape (e.g., AES, SOFI, MU, TSLA).\n*   **Neutralize low-conviction signals:** Force any signal hovering in the 45–55% ambiguous zone to a neutral/pass state. Eliminate blanket or flat 50% short predictions, which repeatedly caused catastrophic losses on high-beta names experiencing short squeezes (e.g., WULF, NOK, IREN, INTC).\n*   **Implement a pre-market relative strength short-override:** Automatically flip or suppress `LOSE` (short) signals to neutral when an underlying equity demonstrates pre-market or intraday relative strength above +2% to +3%. This prevents shorting high-beta momentum leaders and surging short-squeeze candidates during bull market regimes (e.g., AG, RIG, AVGO).\n*   **Trust downside momentum only in structurally weak setups:** Rely on bearish `LOSE` predictions strictly when underlying assets show confirmed macro, cyclical, or technical weakness (e.g., INTC, VALE, NIO, T, F), while avoiding shorts on beaten-down growth or defensive names showing idiosyncratic green shoots."
+  "learnings": "Here are the synthesized rules to guide tomorrow's predictions, based on recent postmortems:\n\n*   **Enforce a Strict Neutral Dead-Zone (45%–55% Confidence):** Do not make arbitrary directional bets on signals hovering in the 45-55% range. Force a neutral stance or pass on these marginal probabilities to eliminate false positives on high-beta names (like WULF, NOK, AES, and SOFI). \n*   **Impose a Pre-Market Momentum/Relative Strength Override (>+3%):** Automatically flip or override bearish \"LOSE\" signals to neutral when underlying equities show pre-market or intraday relative strength above +3%. This prevents short-squeezing on high-beta momentum leaders (such as AG, RIG, AVGO, IREN, and INTC).\n*   **Require >55% Confirmation for Bullish \"WIN\" Calls:** Do not issue a `WIN` prediction on mild bullish biases (51-54%) in flat or volatile markets. Demand a higher confidence threshold (>55%) backed by strong underlying momentum to avoid false breakouts (as seen with TSLA, MU, and SOFI).\n*   **Trust Short-Side Signals Only on Weak/Structurally Impaired Trends:** Trust bearish \"LOSE\" predictions specifically when capturing continuation drops in weak macro setups, cyclical laggards, or extreme downside momentum (proven successful on INTC, VALE, NIO, and T), but strictly avoid applying a blanket bearish bias across a surging broader tape.\n*   **Upgrade Beaten-Down Growth to \"WIN\" on Positive Green Shoots:** Avoid blindly shorting the entire watchlist; implement a sector-specific filter that upgrades predictions to \"WIN\" for oversold or beaten-down growth/rebounding names showing early signs of positive relative strength rather than treating all low-confidence scores as automatic shorts."
 }
